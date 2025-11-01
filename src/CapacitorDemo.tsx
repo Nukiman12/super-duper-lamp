@@ -76,3 +76,5 @@ function CapacitorDemo() {
 
 export default CapacitorDemo;
 
+
+

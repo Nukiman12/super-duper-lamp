@@ -4,7 +4,6 @@ const config: CapacitorConfig = {
   appId: 'com.onlinelibrary.app',
   appName: 'OnlineLibrary',
   webDir: 'dist/client',
-  bundledWebRuntime: false,
   server: {
     androidScheme: 'https'
   }
